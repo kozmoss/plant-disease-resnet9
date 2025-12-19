@@ -1,0 +1,24 @@
+# Veri Seti (En önemlisi!)
+# Veri setini indirdiğin klasör ismini buraya yazmalısın
+kaggle/
+datasets/
+New Plant Diseases Dataset(Augmented)/
+
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# Jupyter Notebook yedekleri
+.ipynb_checkpoints
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Model ağırlıkları (Eğer modeli .pth olarak kaydettiysen ve çok büyükse)
+*.pth
+*.onnx
